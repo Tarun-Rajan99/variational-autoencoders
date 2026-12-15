@@ -1,4 +1,4 @@
-# Variational Autoencoders
+# Variational Autoencoders — Image Generation and Latent Space Analysis
 
 Completed as part of the **Probabilistic Generative Models coursework for an MSc in Statistics**, this project investigates MNIST generation, reconstruction and latent-distribution mismatch using variational autoencoders.
 
